@@ -15,5 +15,5 @@ Archivos
 📊 Planilla de casos de prueba (.xlsx)
 📄 Entrega Final (PDF)
 
-Renato Sandes Caccia · [LinkedIn](https://www.linkedin.com/in/tu-usuario)
+Renato Sandes Caccia · [LinkedIn](https://www.linkedin.com/in/renato-felice-sandes-caccia/)
 
