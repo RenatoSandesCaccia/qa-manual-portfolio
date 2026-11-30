@@ -1,4 +1,4 @@
-Bitácora QA 🧪 · Testing manual de punta a punta
+Bitácora QA 🧪 
 
 Prácticas y documentación de QA Testing Manual, hechas en el curso del Ministerio de Educación de la Ciudad de Buenos Aires (2026).
 
